@@ -1,0 +1,14 @@
+import random
+
+colors = ["red", "blue", "green", "yellow", "orange"]
+shapes = ["circle", "square", "triangle", "rectangle"]
+
+random_color = random.choice(colors)
+random_shape = random.choice(shapes)
+
+if random_color == "red" and random_shape == "circle":
+    print("The red circle is the target!")
+elif random_shape == "triangle":
+    print("It's a triangle shape.")
+else:
+    print("Random selection: {} {}".format(random_color, random_shape))
